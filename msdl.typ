@@ -28,7 +28,7 @@
   ]
 ]
 
-#let msdl(title: "", authors: (), abstract: "", index: "", body) = {
+#let msdl(title: "", authors: (), abstract: "", index: "", columns: 2, body) = {
   set document(title: title)
   set page(
     paper: "a4",
@@ -43,7 +43,7 @@
         datetime.today().display()
       )
     ],
-    columns: 2,
+    columns: columns,
   )
   titleblock_(title, authors, abstract)
   set heading(numbering: "1.1")
